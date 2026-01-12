@@ -13,3 +13,4 @@ spec:
   kernelArguments:
     - intel_iommu=on
     - iommu=pt
+    - rd.driver.pre=iavf
